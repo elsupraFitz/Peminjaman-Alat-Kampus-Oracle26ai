@@ -75,7 +75,7 @@ SELECT
     ag.id_anggota,
     ag.nama AS nama_anggota,
     ag.jurusan,
-    COUNT(p.no_pinjam) AS total_transaksi,
+    COUNT(DISTINCT p.no_pinjam) AS total_transaksi,
     SUM(dp.jumlah_pinjam) AS total_unit_pernah_dipinjam
 FROM ANGGOTA ag
 INNER JOIN PEMINJAMAN p ON ag.id_anggota = p.id_anggota
