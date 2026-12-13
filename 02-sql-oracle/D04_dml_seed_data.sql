@@ -5,6 +5,8 @@
 -- Urutan Eksekusi : 2 (Jalankan setelah D03_ddl_schema.sql)
 -- ============================================================================
 
+SET DEFINE OFF;
+
 -- 1. BERSIHKAN DATA LAMA & RESET IDENTITY SEQUENCE (Agar aman di-run berulang)
 DELETE FROM PEMBAYARAN;
 DELETE FROM PENDAFTARAN;
