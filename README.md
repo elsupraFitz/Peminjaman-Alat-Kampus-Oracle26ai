@@ -1,9 +1,7 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=F80000¢er=true&vCenter=true&width=820&lines=Sistem+Informasi+Peminjaman+Alat+Kampus;Oracle+Database+26ai+Implementation+(FREEPDB1);Proyek+Akhir+INF209+-+Basis+Data" alt="Typing SVG" />
-</a>
+# 🏛️ Sistem Informasi Peminjaman Alat Kampus
+### *Implementasi Basis Data Relasional & Otomatisasi PL/SQL pada Oracle Database 26ai (`FREEPDB1`)*
 
 <p align="center">
   <b>Solusi Basis Data Relasional Terintegrasi untuk Manajemen Inventaris, Otomatisasi Stok, dan Pelacakan Keterlambatan Perlengkapan Kampus.</b>
@@ -12,7 +10,7 @@
 <!-- Badges -->
 <p align="center">
   <img src="https://img.shields.io/badge/Oracle_Database-26ai_Free-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle 26ai" />
-  <img src="https://img.shields.io/badge/PL%2FSQL-Triggers_%26_Cursors-blue?style=for-the-badge&logo=databricks&logoColor=white" alt="PL/SQL" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-Triggers_%26_Cursors-00758F?style=for-the-badge&logo=databricks&logoColor=white" alt="PL/SQL" />
   <img src="https://img.shields.io/badge/Test_Suite-14%2F14_PASS-2ea44f?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Tests Passing" />
   <img src="https://img.shields.io/badge/Course-INF209_Basis_Data-6f42c1?style=for-the-badge" alt="INF209" />
 </p>
