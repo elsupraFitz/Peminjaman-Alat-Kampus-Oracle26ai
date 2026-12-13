@@ -103,7 +103,7 @@ erDiagram
         date tgl_kembali
         varchar2 status_detail
     }
-
+```
 
 ---
 
@@ -121,7 +121,6 @@ peminjaman-alat-kampus-oracle26ai/
 ├── 03-pengujian-dokumentasi/
 │   └── D08_test_suite_tc01_tc14.sql # Automated Test Suite (14 skenario positif & negatif)
 └── README.md                        # Dokumentasi utama repositori
-
 ```
 
 ---
@@ -132,7 +131,7 @@ peminjaman-alat-kampus-oracle26ai/
 2. **Eksekusi Berurutan:** Jalankan seluruh file SQL secara berurutan menggunakan perintah *Run Script* (`F5`):
 
 | Urutan | File Skrip | Deskripsi Eksekusi |
-| --- | --- | --- |
+| :-: | :--- | :--- |
 | **1** | `02-sql-oracle/D03_ddl_schema.sql` | Membersihkan objek lama dan membentuk 6 tabel utama beserta seluruh *constraint*. |
 | **2** | `02-sql-oracle/D04_triggers_and_plsql.sql` | Mengaktifkan trigger pengelola stok otomatis, trigger status selesai, *cursor*, dan prosedur validasi. |
 | **3** | `02-sql-oracle/D05_dml_seed_data.sql` | Memasukkan data master sintetis, transaksi uji, pengembalian penuh/parsial, serta pembatalan detail. |
@@ -144,6 +143,29 @@ peminjaman-alat-kampus-oracle26ai/
 
 ## ✅ Ringkasan Hasil Pengujian (`TC01` – `TC14`)
 
+<details>
+<summary><b>Klik untuk melihat rincian hasil eksekusi Test Plan (100% PASS)</b></summary>
+<br>
+
+| ID | Skenario Pengujian | Hasil Aktual di Oracle 26ai | Status |
+| :-: | :--- | :--- | :-: |
+| **TC01** | Insert data anggota valid | Data tersimpan tanpa pelanggaran constraint | `PASS` |
+| **TC02** | Insert email duplikat | Ditolak sistem (`ORA-00001: unique constraint violated`) | `PASS` |
+| **TC03** | Insert alat dengan kategori tidak valid | Ditolak sistem (`ORA-02291: parent key not found`) | `PASS` |
+| **TC04** | Insert jumlah pinjam bernilai `0` | Ditolak sistem (`ORA-02290: check constraint violated`) | `PASS` |
+| **TC05** | Peminjaman melebihi stok tersedia | Ditolak trigger (`ORA-20001: Stok tidak mencukupi`) | `PASS` |
+| **TC06** | Pengembalian alat (`DIKEMBALIKAN`) | Stok otomatis bertambah kembali dan status header diperbarui | `PASS` |
+| **TC07** | Multi-table `JOIN` transaksi lengkap | Menampilkan relasi akurat 5 tabel transaksi & master | `PASS` |
+| **TC08** | Pembatalan transaksi dengan `ROLLBACK` | Nilai data kembali persis ke kondisi sebelum transaksi | `PASS` |
+| **TC09** | Pemulihan parsial dengan `SAVEPOINT` | Perubahan setelah `SAVEPOINT` dibatalkan, sebelumnya tersimpan | `PASS` |
+| **TC10** | Pelanggaran `VIEW WITH CHECK OPTION` | Ditolak sistem (`ORA-01402: where-clause violation`) | `PASS` |
+| **TC11** | DML `DELETE` pada `VIEW WITH READ ONLY` | Ditolak sistem (`ORA-42399: cannot perform DML on read-only view`) | `PASS` |
+| **TC12** | Eksekusi *Explicit Cursor* PL/SQL | Menampilkan daftar peminjaman berjalan dan estimasi denda | `PASS` |
+| **TC13** | Deployment bersih pada skema kosong | Seluruh 13 objek utama (tabel, trigger, view, prosedur) `VALID` | `PASS` |
+| **TC14** | Penghapusan detail pinjam berstatus `DIPINJAM` | Stok alat otomatis dipulihkan sesuai jumlah unit | `PASS` |
+
+</details>
+
 ---
 
 ## 🔗 Publikasi & Dokumentasi Proyek
@@ -151,5 +173,5 @@ peminjaman-alat-kampus-oracle26ai/
 * 📄 **Laporan Teknis Lengkap (PDF):** *(Tersedia di folder `03-pengujian-dokumentasi/`)*
 * ✍️ **Artikel Medium Kelompok:** *[Tambahkan tautan artikel Medium di sini setelah tayang]*
 * 💼 **Publikasi LinkedIn:**
-* **Raihan Ali:** *[Tambahkan tautan postingan LinkedIn Raihan Ali]*
-* **Bayu Aji Dimas Prasetyo:** *[Tambahkan tautan postingan LinkedIn Bayu Aji Dimas Prasetyo]*
+  * **Raihan Ali:** *[Tambahkan tautan postingan LinkedIn Raihan Ali]*
+  * **Bayu Aji Dimas Prasetyo:** *[Tambahkan tautan postingan LinkedIn Bayu Aji Dimas Prasetyo]*
