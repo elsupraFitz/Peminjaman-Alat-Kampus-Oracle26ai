@@ -169,7 +169,7 @@ peminjaman-alat-kampus-oracle26ai/
 ## 🔗 Publikasi & Dokumentasi Proyek
 
 * 📄 **Laporan Teknis Lengkap (PDF):** *(Tersedia di folder `03-pengujian-dokumentasi/`)*
-* ✍️ **Artikel Medium Kelompok:** *[https://medium.com/@alikharisma70/membangun-sistem-informasi-peminjaman-alat-kampus-menggunakan-oracle-database-d020c5a27ae4]*
+* ✍️ **Artikel Medium Kelompok:** *https://medium.com/@alikharisma70/membangun-sistem-informasi-peminjaman-alat-kampus-menggunakan-oracle-database-d020c5a27ae4*
 * 💼 **Publikasi LinkedIn:**
   * **Raihan Ali:** *[Tambahkan tautan postingan LinkedIn Raihan Ali]*
   * **Bayu Aji Dimas Prasetyo:** *[Tambahkan tautan postingan LinkedIn Bayu Aji Dimas Prasetyo]*
